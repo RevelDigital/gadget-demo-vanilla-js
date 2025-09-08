@@ -1,13 +1,51 @@
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Vanilla JS Project</title>
-        <link rel="stylesheet" href="./styles.css">
-    </head>
-    <body>
-        <h1>Hello, Vanilla JavaScript!</h1>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla JS Project</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="min-h-screen bg-gray-900 flex flex-col items-center py-10 text-gray-100">
+        <h1 class="text-3xl font-bold text-blue-400 mb-6">Revel Digital Client SDK Demo</h1>
+        <button id="refreshBtn"
+            class="mb-8 px-6 py-2 bg-blue-700 text-white rounded shadow hover:bg-blue-800 transition">Refresh Values</button>
+        <div class="values w-full max-w-2xl bg-gray-800 rounded-lg shadow p-6 mb-8">
+            <h2 class="text-xl font-semibold mb-4 text-gray-100">Current Values</h2>
+            <ul class="space-y-3">
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Device Time:</span> <span id="deviceTime" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Device Timezone Name:</span> <span id="deviceTimeZoneName" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Device Timezone ID:</span> <span id="deviceTimeZoneID" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Device Timezone Offset:</span> <span id="deviceTimeZoneOffset" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Language Code:</span> <span id="languageCode" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Device Key:</span> <span id="deviceKey" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Revel Root:</span> <span id="revelRoot" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">SDK Version:</span> <span id="sdkVersion" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Is Preview Mode:</span> <span id="isPreviewMode" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex flex-col border-b border-gray-700 pb-2"><span class="font-medium mb-1">Device Details:</span> <pre id="deviceDetails" class="bg-gray-900 p-2 rounded text-xs text-gray-200"></pre></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Width:</span> <span id="width" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Height:</span> <span id="height" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex justify-between items-center border-b border-gray-700 pb-2"><span class="font-medium">Duration:</span> <span id="duration" class="bg-gray-700 px-2 py-1 rounded"></span></li>
+                <li class="flex flex-col"><span class="font-medium mb-1">Command Map:</span> <pre id="commandMap" class="bg-gray-900 p-2 rounded text-xs text-gray-200"></pre></li>
+            </ul>
+        </div>
+        <div class="actions w-full max-w-2xl bg-gray-800 rounded-lg shadow p-6 flex flex-wrap gap-4 justify-center">
+            <h2 class="w-full text-xl font-semibold mb-4 text-gray-100">Test Actions</h2>
+            <button id="sendCommandBtn"
+                class="px-6 py-2 bg-green-700 text-white rounded shadow hover:bg-green-800 transition">Send Command</button>
+            <button id="finishBtn"
+                class="px-6 py-2 bg-red-700 text-white rounded shadow hover:bg-red-800 transition">Finish</button>
+            <button id="trackBtn"
+                class="px-6 py-2 bg-yellow-600 text-white rounded shadow hover:bg-yellow-700 transition">Track Event</button>
+            <button id="timeEventBtn"
+                class="px-6 py-2 bg-purple-700 text-white rounded shadow hover:bg-purple-800 transition">Time Event</button>
+        </div>
         <script type="module" src="./app.js"></script>
-    </body>
-    </html>
+    </div>
+</body>
+
+</html>
