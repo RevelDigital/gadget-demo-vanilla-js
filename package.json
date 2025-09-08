@@ -4,7 +4,7 @@
   "source": "src/index.html",
   "browserslist": "> 0.5%, last 2 versions, not dead",
   "scripts": {
-    "start": "parcel serve src/index.html --public-url=/",
+    "start": "parcel src/index.html --public-url=/",
     "build": "parcel build src/index.html",
     "test": "echo \"Error: no test specified\" && exit 1",
     "build:gadget": "npm run build && npx gadgetizer --build-only"
