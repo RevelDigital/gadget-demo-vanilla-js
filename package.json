@@ -17,8 +17,10 @@
     "parcel": "^2.15.4"
   },
   "dependencies": {
+    "@reveldigital/client-sdk": "latest",
     "@reveldigital/gadget-types": "latest",
-    "@reveldigital/client-sdk": "latest"
+    "@tailwindcss/postcss": "^4.1.13",
+    "tailwindcss": "^4.1.13"
   },
   "targets": {
     "default": {
