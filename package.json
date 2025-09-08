@@ -4,9 +4,10 @@
   "source": "src/index.html",
   "browserslist": "> 0.5%, last 2 versions, not dead",
   "scripts": {
-    "start": "parcel src/index.html",
+    "start": "parcel serve src/index.html --public-url=/",
     "build": "parcel build src/index.html",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:gadget": "npm run build && npx gadgetizer --build-only"
   },
   "keywords": [],
   "author": "",
@@ -14,5 +15,14 @@
   "description": "",
   "devDependencies": {
     "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "@reveldigital/gadget-types": "latest",
+    "@reveldigital/client-sdk": "latest"
+  },
+  "targets": {
+    "default": {
+      "publicUrl": "https://RevelDigital.github.io/gadget-demo-vanilla-js/"
+    }
   }
 }
