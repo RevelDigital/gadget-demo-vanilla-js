@@ -24,7 +24,7 @@
     <UserPref name="ForeColor" datatype="hidden"/>
     <UserPref name="BackColor" datatype="hidden"/>
   </ModulePrefs>
-  <Content type="html"><![CDATA[<body>
+  <Content type="html"><![CDATA[<script src=https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4></script><body>
     <div class="bg-gray-900 flex flex-col items-center min-h-screen py-10 text-gray-100">
         <h1 class="font-bold mb-6 text-3xl text-blue-400">Revel Digital Client SDK Demo</h1>
         <button id=refreshBtn class="bg-blue-700 hover:bg-blue-800 mb-8 px-6 py-2 rounded shadow text-white transition">Refresh Values</button>
@@ -56,6 +56,7 @@
         </div>
         <script type=module src=https://reveldigital.github.io/gadget-demo-vanilla-js/gadget-demo-vanilla-js.d2947292.js></script>
     </div>
+
 
 
 </body>]]></Content>
