@@ -24,7 +24,7 @@
     <UserPref name="ForeColor" datatype="hidden"/>
     <UserPref name="BackColor" datatype="hidden"/>
   </ModulePrefs>
-  <Content type="html"><![CDATA[<body class="bg-gradient-to-br from-gray-950 min-h-screen text-gray-100 to-gray-800 via-gray-900">
+  <Content type="html"><![CDATA[<link href=https://reveldigital.github.io/gadget-demo-vanilla-js/gadget-demo-vanilla-js.73e7990e.css rel=stylesheet><body class="bg-gradient-to-br from-gray-950 min-h-screen text-gray-100 to-gray-800 via-gray-900">
     <div class="flex flex-col items-center min-h-screen px-4 py-12">
         <div class="bg-gray-900/80 border border-gray-800 max-w-2xl mb-10 p-8 rounded-2xl shadow-xl w-full">
             <h1 class="font-extrabold mb-2 text-4xl text-center text-indigo-400 tracking-tight">Revel Digital Gadget Demo</h1>
